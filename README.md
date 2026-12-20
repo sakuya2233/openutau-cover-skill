@@ -21,6 +21,17 @@ Copy-Item .\references $dest -Recurse -Force
 
 主要面向 Windows 和没有独立显卡的电脑，也可按实际工具调整到其他系统。用户需要自行安装 OpenUtau、合适的歌手声库，以及所选的人声分离、歌词识别、音高提取、音素对齐和音频处理工具。CPU 推理可行，但处理速度受音频长度、模型大小、内存和处理器影响。
 
+## 参考与致谢
+
+这套方法建立在多个开源项目、论文和音频标准之上，主要包括：
+
+- [OpenUtau](https://github.com/openutau/openutau) 与 [DiffSinger](https://github.com/openvpi/DiffSinger)：可编辑工程和歌声合成。
+- [GAME](https://github.com/openvpi/GAME) 与 [RMVPE](https://github.com/Dream-High/RMVPE)：音符转写和原唱基频提取。
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper)、[TIFA](https://github.com/openvpi/TIFA) 与 [tifa.cpp](https://github.com/KakaruHayate/tifa.cpp)：歌词初识别和音素对齐。
+- [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) 与 [FFmpeg](https://ffmpeg.org/)：人声分离、音频处理和混音。
+
+完整的项目链接、DiffSinger / Whisper / RMVPE 论文以及响度标准见[参考项目与文献](references/bibliography.md)。本仓库中的参数属于实践起点，不是论文给出的通用最优值。
+
 ## 许可
 
 本仓库文档以 MIT License 发布。文中提及的第三方项目、模型、声库及商标仍受其各自的许可和条款约束。

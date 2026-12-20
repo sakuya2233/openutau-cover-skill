@@ -101,3 +101,7 @@ Before delivery, verify:
 ## Privacy and rights
 
 Only process and publish audio the user is entitled to use. Keep lyrics, source audio, stems, model weights, voicebanks, credentials, private logs, machine-specific paths, and generated songs out of the skill repository. The public skill should describe reusable methods and point users to upstream sources; it should not redistribute third-party assets.
+
+## Upstream references
+
+For the projects, papers, and loudness standards behind these methods, see [参考项目与文献](bibliography.md). Empirical starting parameters in this guide are not attributed to those papers.
